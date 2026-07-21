@@ -1,0 +1,43 @@
+{
+  "name": "@rampstack/umami-mcp",
+  "version": "0.1.0",
+  "description": "Read-only Model Context Protocol server for Umami Cloud analytics. GET-only by construction.",
+  "license": "MIT",
+  "author": "Rampstack",
+  "type": "module",
+  "bin": {
+    "umami-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "SMOKE.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rampstackco/umami-mcp.git"
+  },
+  "keywords": [
+    "umami",
+    "analytics",
+    "mcp",
+    "model-context-protocol",
+    "read-only"
+  ]
+}
